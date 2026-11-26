@@ -1,6 +1,7 @@
 // LOCAL
 var host = window.location.host;
-var baseurl = "http://" + host + "/aso-web-4/public/index.php/";
+console.log("host: " + host);
+var baseurl = "http://" + host + "/index.php/";
 var linksitioweb = "http://" + host + "/aso-web-4/public/";
 
 var baseurlalt = "http://" + host + "/aso-web-4/public/index.php/";

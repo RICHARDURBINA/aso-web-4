@@ -4,7 +4,9 @@ use CodeIgniter\Router\RouteCollection;
 
 /** @var RouteCollection $routes */
 //$routes->get('/', 'Home::index');
-
+$routes->options('(:any)', static function () {
+    return response()->setStatusCode(204);
+});
 // ==========================================
 // RUTAS DE LOGIN Y SESIÓN
 // ==========================================

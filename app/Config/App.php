@@ -14,8 +14,8 @@ class App extends BaseConfig
      * Aquí puedes hacerla dinámica usando $_SERVER['SERVER_NAME'] 
      * al igual que lo hacías en CodeIgniter 3.
      */
-    public string $baseURL;
-    //public string $baseURL = 'http://localhost:8080/';
+    //public string $baseURL;
+    public string $baseURL = 'http://localhost:9500/';
 
     public function __construct()
     {
@@ -27,7 +27,8 @@ class App extends BaseConfig
         
         // Ajusta '/aso-web-4/' según el nombre de la carpeta de tu proyecto en htdocs
         //$this->baseURL = $protocol . $serverName . '/aso-web-4/';
-        $this->baseURL = $protocol . $serverName . '/aso-web-4/public/';
+        $this->baseURL = $protocol . $serverName . ':9500/aso-web-4/public/';
+        $this->baseURL = $protocol . $serverName . ':9500/';
     }
 
 
@@ -107,7 +108,7 @@ class App extends BaseConfig
      * strings (like currency markers, numbers, etc), that your program
      * should run under for this request.
      */
-    public string $defaultLocale = 'en';
+    public string $defaultLocale = 'es';
 
     /**
      * --------------------------------------------------------------------------
@@ -134,7 +135,7 @@ class App extends BaseConfig
      *
      * @var list<string>
      */
-    public array $supportedLocales = ['en'];
+    public array $supportedLocales = ['en','es'];
 
     /**
      * --------------------------------------------------------------------------
